@@ -14,7 +14,7 @@ Tools used:
 
 Few BLOOPERS:
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d89c472e-71f2-4800-9ad3-10a7142ea96e" />
-<img width="1920" height="1080" alt="Screenshot from 2026-12-12 16-43-00" src="https://github.com/user-attachments/assets/c5821d67-dc9d-46a5-9e6b-2017b9fe3624" />
+
 <img width="1920" height="1080" alt="Screenshot from 2026-12-13 15-52-32" src="https://github.com/user-attachments/assets/b27ddcca-1f03-443d-a3c4-fe219c4a4ce4" />
 <img width="1920" height="1080" alt="Screenshot from 2026-12-14 16-38-11" src="https://github.com/user-attachments/assets/f20d7b05-13c1-45fa-a384-c80ec45373e0" />
 
